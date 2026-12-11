@@ -20,7 +20,7 @@
     <circle cx="770" cy="90" r="22" fill="#2f81f7"><animate attributeName="r" values="20;25;20" dur="2.9s" repeatCount="indefinite"/></circle>
     <circle cx="760" cy="235" r="24" fill="#3fb950"><animate attributeName="r" values="22;27;22" dur="3.1s" repeatCount="indefinite"/></circle>
     <circle cx="180" cy="230" r="20" fill="#f778ba"><animate attributeName="r" values="18;23;18" dur="3.6s" repeatCount="indefinite"/></circle>
-    <text x="300" y="166" fill="#ffffff">GeoPE</text>
+    <text x="300" y="166" fill="#ffffff">Graph</text>
     <text x="640" y="156" fill="#ffffff">GNN</text>
     <text x="450" y="300">every node has a place — positional encoding finds it</text>
   </g>

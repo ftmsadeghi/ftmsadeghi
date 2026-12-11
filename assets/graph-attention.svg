@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8957e5" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8957e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b2e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="380" rx="24" fill="url(#bg)"/>
+
+  <!-- coordinate grid: position is information -->
+  <g stroke="#2f81f7" stroke-width="1" opacity="0.14">
+    <path d="M80 40 V330 M200 40 V330 M320 40 V330 M440 40 V330 M560 40 V330 M680 40 V330 M800 40 V330"/>
+    <path d="M50 90 H910 M50 160 H910 M50 230 H910 M50 300 H910"/>
+  </g>
+  <g fill="#58a6ff" font-size="12" opacity="0.75">
+    <text x="905" y="352">x</text>
+    <text x="58" y="352">y</text>
+  </g>
+
+  <!-- attention edges from the query node: thickness = attention weight -->
+  <g stroke-linecap="round">
+    <line x1="480" y1="190" x2="210" y2="110" stroke="#2f81f7" stroke-width="3" opacity="0.45"/>
+    <line x1="480" y1="190" x2="330" y2="285" stroke="#3fb950" stroke-width="6" opacity="0.75"/>
+    <line x1="480" y1="190" x2="610" y2="95" stroke="#db61a2" stroke-width="11" opacity="0.95">
+      <animate attributeName="opacity" values="0.95;0.55;0.95" dur="2.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="480" y1="190" x2="735" y2="255" stroke="#d29922" stroke-width="8" opacity="0.85">
+      <animate attributeName="opacity" values="0.55;0.95;0.55" dur="2.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="480" y1="190" x2="820" y2="120" stroke="#8957e5" stroke-width="2" opacity="0.35"/>
+    <!-- structural edges between neighbours -->
+    <g stroke="#8b949e" stroke-width="1.6" opacity="0.4" stroke-dasharray="5 6">
+      <line x1="210" y1="110" x2="330" y2="285"/>
+      <line x1="610" y1="95" x2="820" y2="120"/>
+      <line x1="735" y1="255" x2="820" y2="120"/>
+      <line x1="330" y1="285" x2="735" y2="255"/>
+    </g>
+  </g>
+
+  <!-- attention weights -->
+  <g font-size="15" font-weight="600">
+    <text x="318" y="132" fill="#79b8ff">α = 0.12</text>
+    <text x="372" y="252" fill="#56d364">α = 0.24</text>
+    <text x="520" y="112" fill="#ff7bcd">α = 0.41</text>
+    <text x="600" y="252" fill="#e3b341">α = 0.18</text>
+    <text x="660" y="140" fill="#bc8cff">α = 0.05</text>
+  </g>
+
+  <!-- travelling pulses along the strongest attention edge -->
+  <circle r="6" fill="#ffffff">
+    <animateMotion dur="2.6s" repeatCount="indefinite" path="M610 95 L480 190"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="#ffe1a8">
+    <animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M735 255 L480 190"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- query glow -->
+  <circle cx="480" cy="190" r="86" fill="url(#glow)">
+    <animate attributeName="r" values="76;94;76" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- nodes -->
+  <g text-anchor="middle">
+    <circle cx="210" cy="110" r="24" fill="#1f6feb"/>
+    <circle cx="330" cy="285" r="27" fill="#238636"/>
+    <circle cx="610" cy="95" r="31" fill="#bf3989">
+      <animate attributeName="r" values="29;34;29" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="735" cy="255" r="28" fill="#9e6a03"/>
+    <circle cx="820" cy="120" r="21" fill="#6e40c9"/>
+    <circle cx="480" cy="190" r="40" fill="#8957e5" stroke="#ffffff" stroke-width="2.5">
+      <animate attributeName="r" values="38;43;38" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <g fill="#ffffff" font-weight="700">
+      <text x="480" y="186" font-size="17">query</text>
+      <text x="480" y="206" font-size="12" font-weight="400">node v</text>
+      <text x="610" y="101" font-size="15">u₁</text>
+      <text x="735" y="261" font-size="15">u₂</text>
+      <text x="330" y="291" font-size="15">u₃</text>
+      <text x="210" y="116" font-size="15">u₄</text>
+      <text x="820" y="126" font-size="15">u₅</text>
+    </g>
+  </g>
+
+  <!-- positional codes: a tiny barcode under every node -->
+  <g>
+    <g transform="translate(186,146)"><rect width="7" height="20" fill="#79b8ff"/><rect x="11" width="7" height="11" fill="#79b8ff" opacity="0.6"/><rect x="22" width="7" height="16" fill="#79b8ff" opacity="0.8"/><rect x="33" width="7" height="7" fill="#79b8ff" opacity="0.45"/></g>
+    <g transform="translate(306,324)"><rect width="7" height="10" fill="#56d364" opacity="0.6"/><rect x="11" width="7" height="20" fill="#56d364"/><rect x="22" width="7" height="13" fill="#56d364" opacity="0.75"/><rect x="33" width="7" height="17" fill="#56d364" opacity="0.9"/></g>
+    <g transform="translate(586,138)"><rect width="7" height="18" fill="#ff7bcd"/><rect x="11" width="7" height="20" fill="#ff7bcd"/><rect x="22" width="7" height="9" fill="#ff7bcd" opacity="0.55"/><rect x="33" width="7" height="14" fill="#ff7bcd" opacity="0.8"/></g>
+    <g transform="translate(711,295)"><rect width="7" height="13" fill="#e3b341" opacity="0.75"/><rect x="11" width="7" height="8" fill="#e3b341" opacity="0.5"/><rect x="22" width="7" height="20" fill="#e3b341"/><rect x="33" width="7" height="15" fill="#e3b341" opacity="0.85"/></g>
+    <g transform="translate(799,153)"><rect width="7" height="9" fill="#bc8cff" opacity="0.55"/><rect x="11" width="7" height="15" fill="#bc8cff" opacity="0.8"/><rect x="22" width="7" height="11" fill="#bc8cff" opacity="0.65"/><rect x="33" width="7" height="19" fill="#bc8cff"/></g>
+    <g transform="translate(452,242)"><rect width="8" height="20" fill="#d2a8ff"/><rect x="12" width="8" height="14" fill="#d2a8ff" opacity="0.8"/><rect x="24" width="8" height="18" fill="#d2a8ff" opacity="0.92"/><rect x="36" width="8" height="10" fill="#d2a8ff" opacity="0.6"/></g>
+  </g>
+
+  <g fill="#c9d1d9" font-size="15">
+    <text x="60" y="52" font-weight="700" fill="#f0f6fc">attention, reading structure</text>
+    <text x="60" y="74" opacity="0.85">thicker edge = stronger attention · barcode = positional code</text>
+  </g>
+</svg>

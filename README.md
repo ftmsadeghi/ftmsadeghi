@@ -14,7 +14,7 @@
   <img src="./assets/graph.svg" width="100%" alt="An animated graph: nodes pulsing, edges lighting up — every node has a place, positional encoding finds it" />
 </picture>
 
-<sub>An animated sketch of my research world — structure is information, and attention should be able to read it.</sub>
+<sub>Attention reading structure: the query node weighs its neighbours — thicker edge, stronger attention; the barcode under each node is its positional code.</sub>
 
 </div>
 

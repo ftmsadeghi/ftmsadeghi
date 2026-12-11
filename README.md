@@ -1,16 +1,64 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ftmsadeghi/ftmsadeghi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Fatemeh! 👋
 
-Here are some ideas to get you started:
+### 🕸️ Applied mathematician · 🤖 Graph learning researcher · 🌱 AI education
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**PhD Candidate in Applied Mathematics @ Tarbiat Modares University**
+
+*Every node has a place — positional encoding finds it.*
+
+[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab) · [Teaching](#teaching--ai-education) · [How I work](#how-i-work)
+
+<picture>
+  <img src="./assets/graph.svg" width="100%" alt="An animated graph: nodes pulsing, edges lighting up — every node has a place, positional encoding finds it" />
+</picture>
+
+<sub>An animated sketch of my research world — structure is information, and attention should be able to read it.</sub>
+
+</div>
+
+## My world
+
+Hi! I'm **Fatemeh Sadeghi**, a **PhD candidate in Applied Mathematics** at Tarbiat Modares University, supervised by [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi). My research lives where **graph neural networks, graph transformers and geometry** meet.
+
+I work on making graph models understand structure, not just memorize it. How does learning actually happen? 🧩
+
+> **Structure is information. A good model should be able to read it.**
+
+## Research mode
+
+### 🕸️ Graphs have geometry. Models should know it.
+
+My doctoral research focuses on **positional encoding for graph transformers** — giving attention mechanisms a real sense of where nodes sit in the graph's geometry.
+
+Current project: **GeoPE**, a geometry-aware positional encoding based on multidimensional scaling of shortest-path distances, with an extension to directed graphs via hitting times.
+
+Questions I keep coming back to:
+
+- **📍 Position:** how should a transformer know where a node lives in the graph?
+- **🌊 Smoothing:** why do deep graph networks wash out node identity, and how do we stop it?
+- **📐 Geometry:** what does the shape of a graph tell us that its adjacency matrix hides?
+
+**Research keywords:** `Graph Neural Networks` · `Graph Transformers` · `Positional Encoding` · `Spectral Methods` · `Geometric Deep Learning`
+
+Also in my toolbox: computer vision and large language models.
+
+## Eslahchi Lab
+
+I'm a member of [Eslahchi Lab](https://github.com/eslahchi-lab), our research group's code home at Tarbiat Modares University — student code, published openly, with the supervision behind it made explicit.
+
+## Teaching & AI education
+
+I work on **AI education for elementary-school teachers**: training content on AI literacy, ethics and privacy in the classroom, so the next generation meets AI with curiosity and a critical eye. 🌱
+
+## How I work
+
+- 🧭 Start from the structure: draw the graph before touching the model.
+- 🔬 Baselines first, claims second; if it does not beat the simple thing, it is not a result yet.
+- 🌱 Build in the open: code, notes and dead ends included.
+
+## Say hello
+
+- 🕸️ Lab: [github.com/eslahchi-lab](https://github.com/eslahchi-lab)
+- 🎓 Supervisor: [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi)

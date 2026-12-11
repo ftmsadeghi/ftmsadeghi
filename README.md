@@ -20,11 +20,13 @@
 
 ## My world
 
-Hi! I'm **Fatemeh Sadeghi**, a **PhD candidate in Applied Mathematics** at Tarbiat Modares University, supervised by [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi). My research lives where **graph neural networks, graph transformers and geometry** meet.
+Hi! I'm **Fatemeh Sadeghi**, a **PhD candidate in Applied Mathematics** at Tarbiat Modares University, supervised by [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi), researching **Graph Neural Networks**.
 
-I work on making graph models understand structure, not just memorize it. How does learning actually happen? 🧩
+What got me hooked is a pretty simple idea: a lot of the world is basically things connected to other things, and graphs are a surprisingly good way to make sense of that. 🕸️
 
-> **Structure is information. A good model should be able to read it.**
+Most of my days are spent somewhere between math and code, trying to make these models a little smarter and a little more reliable. I like problems that don't have an obvious answer yet — that's usually where the interesting stuff hides.
+
+Always happy to chat about research, swap ideas, or hear what other people are working on.
 
 ## Research mode
 

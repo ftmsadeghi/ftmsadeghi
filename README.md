@@ -34,7 +34,7 @@ Always happy to chat about research, swap ideas, or hear what other people are w
 
 My doctoral research focuses on **positional encoding for graph transformers** — giving attention mechanisms a real sense of where nodes sit in the graph's geometry.
 
-Current project: **GeoPE**, a geometry-aware positional encoding based on multidimensional scaling of shortest-path distances, with an extension to directed graphs via hitting times.
+My current work explores how positional information should enter graph transformers so attention can read the graph's geometry, not just its adjacency.
 
 Questions I keep coming back to:
 

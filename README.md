@@ -2,13 +2,11 @@
 
 <div align="center">
 
-### 🌱 AI education
-
 **PhD Candidate in Applied Mathematics @ Tarbiat Modares University**
 
 *Every node has a place — positional encoding finds it.*
 
-[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab) · [Teaching](#teaching--ai-education) · [How I work](#how-i-work)
+[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab) · [How I work](#how-i-work)
 
 </div>
 
@@ -44,9 +42,6 @@ Also in my toolbox: computer vision and large language models.
 
 I'm a member of [Eslahchi Lab](https://github.com/eslahchi-lab), our research group's code home at Tarbiat Modares University — student code, published openly, with the supervision behind it made explicit.
 
-## Teaching & AI education
-
-I work on **AI education for elementary-school teachers**: training content on AI literacy, ethics and privacy in the classroom, so the next generation meets AI with curiosity and a critical eye. 🌱
 
 ## How I work
 

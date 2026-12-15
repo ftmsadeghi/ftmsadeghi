@@ -1,6 +1,6 @@
-<div align="center">
+<p align="center"><img width="100%" alt="Hello! I'm Fatemeh — Graph learning researcher, Applied mathematician" src="./assets/header.svg" /></p>
 
-# Hey, I'm Fatemeh! 👋
+<div align="center">
 
 ### 🕸️ Applied mathematician · 🤖 Graph learning researcher · 🌱 AI education
 

@@ -10,12 +10,6 @@
 
 [My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab) · [Teaching](#teaching--ai-education) · [How I work](#how-i-work)
 
-<picture>
-  <img src="https://raw.githubusercontent.com/ftmsadeghi/ftmsadeghi/663de4c/assets/graph.svg" width="100%" alt="Attention weights from a query node to its neighbours, with a positional-code barcode under each node" />
-</picture>
-
-<sub>Attention reading structure: the query node weighs its neighbours — thicker edge, stronger attention; the barcode under each node is its positional code.</sub>
-
 </div>
 
 ## My world

@@ -6,7 +6,7 @@
 
 *Every node has a place — positional encoding finds it.*
 
-[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab)
+[My world](#my-world) · [My research](#my-research) · [Lab](#eslahchi-lab)
 
 </div>
 
@@ -20,7 +20,7 @@ Most of my days are spent somewhere between math and code, trying to make these 
 
 Always happy to chat about research, swap ideas, or hear what other people are working on.
 
-## Research mode
+## My research
 
 ### 🕸️ Graphs have geometry. Models should know it.
 

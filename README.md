@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🕸️ Applied mathematician · 🤖 Graph learning researcher · 🌱 AI education
+### 🌱 AI education
 
 **PhD Candidate in Applied Mathematics @ Tarbiat Modares University**
 

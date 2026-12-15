@@ -44,7 +44,3 @@ I'm a member of [Eslahchi Lab](https://github.com/eslahchi-lab), our research gr
 
 
 
-## Say hello
-
-- 🕸️ Lab: [github.com/eslahchi-lab](https://github.com/eslahchi-lab)
-- 🎓 Supervisor: [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi)

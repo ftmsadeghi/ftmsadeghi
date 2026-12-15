@@ -1,4 +1,4 @@
-<p align="center"><img width="100%" alt="Hello! I'm Fatemeh — Graph learning researcher, Applied mathematician" src="./assets/header.svg" /></p>
+<p align="center"><img width="80%" alt="Hello! I'm Fatemeh — Graph learning researcher, Applied mathematician" src="./assets/header.png" /></p>
 
 <div align="center">
 

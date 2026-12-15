@@ -6,7 +6,7 @@
 
 *Every node has a place — positional encoding finds it.*
 
-[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab) · [How I work](#how-i-work)
+[My world](#my-world) · [Research](#research-mode) · [Lab](#eslahchi-lab)
 
 </div>
 
@@ -43,11 +43,6 @@ Also in my toolbox: computer vision and large language models.
 I'm a member of [Eslahchi Lab](https://github.com/eslahchi-lab), our research group's code home at Tarbiat Modares University — student code, published openly, with the supervision behind it made explicit.
 
 
-## How I work
-
-- 🧭 Start from the structure: draw the graph before touching the model.
-- 🔬 Baselines first, claims second; if it does not beat the simple thing, it is not a result yet.
-- 🌱 Build in the open: code, notes and dead ends included.
 
 ## Say hello
 

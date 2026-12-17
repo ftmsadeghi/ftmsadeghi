@@ -12,7 +12,7 @@
 
 ## My world
 
-Hi! I'm **Fatemeh Sadeghi**, a **PhD candidate in Applied Mathematics** at Tarbiat Modares University, supervised by [Prof. Mohammad Reza Eslahchi](https://github.com/mr-eslahchi), researching **Graph Neural Networks**.
+Hi! I'm **Fatemeh Sadeghi**, a **PhD candidate in Applied Mathematics** at Tarbiat Modares University, researching **Graph Neural Networks**.
 
 What got me hooked is a pretty simple idea: a lot of the world is basically things connected to other things, and graphs are a surprisingly good way to make sense of that. 🕸️
 
